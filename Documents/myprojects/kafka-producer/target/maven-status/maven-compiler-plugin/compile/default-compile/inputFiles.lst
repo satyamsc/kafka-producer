@@ -1,0 +1,9 @@
+/Users/satyav/Documents/myprojects/kafka-producer/src/main/java/com/example/kafkaproducer/exception/GlobalExceptionHandler.java
+/Users/satyav/Documents/myprojects/kafka-producer/src/main/java/com/example/kafkaproducer/KafkaProducerApplication.java
+/Users/satyav/Documents/myprojects/kafka-producer/src/main/java/com/example/kafkaproducer/service/KafkaProducerService.java
+/Users/satyav/Documents/myprojects/kafka-producer/src/main/java/com/example/kafkaproducer/config/KafkaProducerConfig.java
+/Users/satyav/Documents/myprojects/kafka-producer/src/main/java/com/example/kafkaproducer/config/KafkaConsumerConfig.java
+/Users/satyav/Documents/myprojects/kafka-producer/src/main/java/com/example/kafkaproducer/config/KafkaAdminConfig.java
+/Users/satyav/Documents/myprojects/kafka-producer/src/main/java/com/example/kafkaproducer/config/KafkaConfig.java
+/Users/satyav/Documents/myprojects/kafka-producer/src/main/java/com/example/kafkaproducer/model/User.java
+/Users/satyav/Documents/myprojects/kafka-producer/src/main/java/com/example/kafkaproducer/controller/UserController.java

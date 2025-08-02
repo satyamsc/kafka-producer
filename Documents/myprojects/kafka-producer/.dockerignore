@@ -1,0 +1,23 @@
+# Maven build files
+target/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+
+# Test files
+src/test/
+
+# Git files
+.git/
+.gitignore

@@ -1,0 +1,10 @@
+com/example/kafkaproducer/config/KafkaConfigTest.class
+com/example/kafkaproducer/integration/KafkaIntegrationTest.class
+com/example/kafkaproducer/service/KafkaProducerServiceTest.class
+com/example/kafkaproducer/KafkaProducerApplicationTest.class
+com/example/kafkaproducer/exception/GlobalExceptionHandlerTest.class
+com/example/kafkaproducer/model/UserLombokTest.class
+com/example/kafkaproducer/KafkaProducerApplicationTests.class
+com/example/kafkaproducer/model/UserTest.class
+com/example/kafkaproducer/controller/UserControllerTest.class
+com/example/kafkaproducer/integration/RestApiIntegrationTest.class

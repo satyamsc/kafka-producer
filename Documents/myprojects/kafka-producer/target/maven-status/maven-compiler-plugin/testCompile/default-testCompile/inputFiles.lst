@@ -1,0 +1,10 @@
+/Users/satyav/Documents/myprojects/kafka-producer/src/test/java/com/example/kafkaproducer/integration/RestApiIntegrationTest.java
+/Users/satyav/Documents/myprojects/kafka-producer/src/test/java/com/example/kafkaproducer/exception/GlobalExceptionHandlerTest.java
+/Users/satyav/Documents/myprojects/kafka-producer/src/test/java/com/example/kafkaproducer/service/KafkaProducerServiceTest.java
+/Users/satyav/Documents/myprojects/kafka-producer/src/test/java/com/example/kafkaproducer/integration/KafkaIntegrationTest.java
+/Users/satyav/Documents/myprojects/kafka-producer/src/test/java/com/example/kafkaproducer/model/UserLombokTest.java
+/Users/satyav/Documents/myprojects/kafka-producer/src/test/java/com/example/kafkaproducer/config/KafkaConfigTest.java
+/Users/satyav/Documents/myprojects/kafka-producer/src/test/java/com/example/kafkaproducer/controller/UserControllerTest.java
+/Users/satyav/Documents/myprojects/kafka-producer/src/test/java/com/example/kafkaproducer/KafkaProducerApplicationTests.java
+/Users/satyav/Documents/myprojects/kafka-producer/src/test/java/com/example/kafkaproducer/model/UserTest.java
+/Users/satyav/Documents/myprojects/kafka-producer/src/test/java/com/example/kafkaproducer/KafkaProducerApplicationTest.java
